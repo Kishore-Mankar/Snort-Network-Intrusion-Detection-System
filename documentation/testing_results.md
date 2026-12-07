@@ -45,11 +45,6 @@ The objective was to verify the functionality of custom Snort detection rules by
 - **Testing:** Initiated an SSH connection from Windows 10 to Parrot Security OS.
 - **Expected Alert:** `SSH Connection Detected`
 
-### Test Case 8: UDP Port Scan Detection
-- **Objective:** Detect repeated UDP packets that may indicate UDP port scanning.
-- **Testing:** Generated UDP scanning traffic using Nmap.
-- **Expected Alert:** `UDP Port Scan Detected`
-
 ## 3. Testing Summary
 
 | No. | Test Scenario | Expected Alert | Result |
